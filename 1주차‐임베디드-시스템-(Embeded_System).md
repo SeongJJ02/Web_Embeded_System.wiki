@@ -127,6 +127,8 @@ RTOS는 하드웨어와 소프트웨어의 조율을 감독하는 부분으로 �
 
 ![image](https://github.com/user-attachments/assets/9e8255d2-4158-49a6-94f8-fbdcb9ca251e)
 
+***
+
 ## 마이크로 컨트롤러 유닛(Micro Controller Unit, MCU)
 
 ![image](https://github.com/user-attachments/assets/16147a68-e30e-4e96-8a97-879f9a37e349)
