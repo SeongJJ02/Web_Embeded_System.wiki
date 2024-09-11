@@ -15,6 +15,7 @@
 
 * 마이크로 컨트롤러 유닛(Micro Controller Unit, MCU)과 SoC(System on Chip)
 
+# 임베디드 시스템
 
 ## 임베디드 시스템 이란?
 
@@ -122,7 +123,43 @@ RTOS는 하드웨어와 소프트웨어의 조율을 감독하는 부분으로 �
 * 관리 기술과 팀워크 기술을 향상시키고, 프로그래밍과 정보 기술에 대한 새로운 지식을 지속적으로 학습하고 업데이트해야한다.
 
 
-## 마이크로 컨트롤러 유닛(Micro Controller Unit, MCU)과 SoC(System on Chip)
+# 마이크로 컨트롤러 유닛(Micro Controller Unit, MCU)과 SoC(System on Chip)
+
+
+## 마이크로 컨트롤러 유닛(Micro Controller Unit, MCU)
+
+![image](https://github.com/user-attachments/assets/16147a68-e30e-4e96-8a97-879f9a37e349)
+
+> 마이크로컨트롤러(microcontroller) 또는 MCU(microcontroller unit)는 마이크로프로세서와 입출력 모듈을 하나의 칩으로 만들어 정해진 기능을 수행하는 컴퓨터를 말한다
+
+### 마이크로컨트롤러의 특징
+
+일부 MCU들은 4KHz이하의 낮은 clock rate에서 동작되며 8비트 ADC/DAC를 가지며 매우 저전력(수mW~수uW)에서 동작한다.
+
+대부분의 MCU들은 기본적인 연산기능과 인터럽트 기능을 가지고 있으며 유휴 상태에서는 수nW의 전력밖에 사용하지 않는다.
+
+이러한 특징으로 인해 저용량의 배터리로 오랜 시간 지속되어야 하는 전자기기에 많이 쓰인다.
+
+예시로는 자동차 ECU, 가전제품의 제어 칩, Arduino 보드, 손목시계 등이 있다.
+
+***
+## SoC(System on Chip)
+
+![image](https://github.com/user-attachments/assets/5cde1911-458d-420f-af43-d9c096b26a89)
+
+> SoC는 한 개의 칩에 완전 구동이 가능한 제품과 시스템이 들어 있는 것을 말한다.
+
+컴퓨터가 명령어를 처리하기 위해 필요한 모든 하드웨어 컴포넌트를 하나의 칩에 포함하고 있는 데 비해, SoC는 그 컴퓨터와 필요한 모든 부수적인 전자 부품들을 포함한다.
+
+예를 들면 통신에 사용되는 SoC에는 마이크로프로세서, DSP, 램과 롬 등이 함께 포함될 수 있다.
+
+즉 정보통신 기기의 핵심 기능을 하는 칩으로 정보를 저장하는 메모리부, 디지털 및 아날로그 신호를 제어·가공·처리하는 프로세싱부로 구성되어 있으며, 시스템 기술과 반도체의 설계·제조 기술들이 융합되고 종합된 IT 핵심기술의 결정체이다.
+
+SoC 설계기술의 핵심은 수천만 개에서 수억 개가 넘는 트랜지스터로 구성된 복잡한 SoC의 설계·검증·테스트로 통신·컴퓨터·정보기기의 시스템 기술과 집적회로 설계 및 검증 등 반도체 기술이 융합되어야 개발이 가능하다.
+
+SoC을 이용하면 일반적으로 시스템의 크기가 작아지며, 조립 과정도 단순해진다.
+
+예시로는 스마트폰의 Apple A 시리즈, Qualcomm Snapdragon 등이 있다.
 
 ![image](https://github.com/user-attachments/assets/9e8255d2-4158-49a6-94f8-fbdcb9ca251e)
 
