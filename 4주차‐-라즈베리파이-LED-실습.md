@@ -192,17 +192,78 @@
 
 ## GPIO 사용 실습
   
+`코드`
+
+``` Python
+from gpiozero import LED
+
+led = LED(12)
+
+while True:
+    number_input = int(input("Enter 0 or 1: "))
+
+    if number_input == 1:
+        led.on()
+        print('P1 on -> led1 on')
+    if number_input == 0:
+        led_off()
+        print('P1 off -> led1 off')
+```
 
 ***
 
 ## LED Pull-up 저항 실습
 
+`코드`
 
+``` Python
+
+from gpiozero import LED
+from gpiozero import Button
+from time import sleep
+
+led = LED(21)
+switch = Button(20)
+pullup = LED(16)
+
+while True:
+    pullup.on()
+    sleep(0.5)
+
+    if switch.is_pressed:
+        led.on()
+        print("switch: on")
+    else:
+        led.off()
+        print("switch: off")
+```
 
 ***
 
 ## LED Pull-down 저항 실습
 
+`코드`
 
+``` Python
+
+from gpiozero import LED
+from gpiozero import Button
+from time import sleep
+
+led = LED(21)
+switch = Button(20)
+pulldown = LED(16)
+
+while True:
+    pulldown.off()
+    sleep(0.5)
+    
+    if switch.is_pressed:
+        led.off()
+        print("switch: off")
+    else:
+        led.on()
+        print("switch: on")
+```
 
 ***
