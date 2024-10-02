@@ -10,8 +10,8 @@
 * GPIO
 
 * 통신 프로토콜
-  * I2C (Inter-Integrated Circuit)
   * SPI (Serial Peripheral Interface)
+  * I2C (Inter-Integrated Circuit)
   * UART (Universal Asynchronous Receiver-Transmitter)
   * PCIe (Peripheral Component Interconnect Express)
 
@@ -105,26 +105,28 @@
 
 > Raspberry Pi는 다양한 통신 프로토콜을 지원하여 외부 장치와의 데이터 교환을 가능하게 한다.
 
-## I2C (Inter-Integrated Circuit)
-
-**특징**: 마스터-슬레이브 방식의 양방향 통신
-> **마스터-슬레이브**는 마스터로부터 한 번의 명령 송출에 의해 다수의 슬레이브를 독립적으로 제어하고 그들로부터의 요구정보를 독립적으로 액세스 할 수 있도록 하는 데이터 통신 제어 방법이다
-
-**핀**: SDA (데이터), SCL (클럭)
-
-**속도**: 기본 100kHz, 최대 3.4MHz
-
-**활용**: 온도 센서, RTC, LCD 디스플레이 등
-
 ## SPI (Serial Peripheral Interface)
 
 **특징**: 마스터-슬레이브 방식의 동기식 통신
+
+> **마스터-슬레이브**는 마스터로부터 한 번의 명령 송출에 의해 다수의 슬레이브를 독립적으로 제어하고 그들로부터의 요구정보를 독립적으로 액세스 할 수 있도록 하는 데이터 통신 제어 방법이다
 
 **핀**: MOSI, MISO, SCK, CS
 
 **속도**: MHz 단위의 빠른 데이터 전송
 
 **활용**: 고해상도 디스플레이, SD 카드, DAC 등
+
+## I2C (Inter-Integrated Circuit)
+
+**특징**: 마스터-슬레이브 방식의 양방향 통신
+
+
+**핀**: SDA (데이터), SCL (클럭)
+
+**속도**: 기본 100kHz, 최대 3.4MHz
+
+**활용**: 온도 센서, RTC, LCD 디스플레이 등
 
 ## UART (Universal Asynchronous Receiver-Transmitter)
 
@@ -145,6 +147,21 @@
 | **멀티슬레이브**| 지원(SS 핀 추가 필요)     | 지원(주소 기반)              | 없음                 |
 | **장점**      | 빠른 속도, 안정적         | 핀 절약, 다수 장치 연결 가능   | 간단한 연결, 양방향  |
 | **단점**      | 많은 핀 소모              | 느린 속도                   | 긴 거리에서 노이즈 취약 |
+
+
+## PCIe (Peripheral Component Interconnect Express)
+
+> **PCIe (Peripheral Component Interconnect Express)** 은 컴퓨터의 메인보드와 그래픽카드, SSD, 네트워크 카드 같은 고속 장치들을 연결하는 고속 데이터 전송 인터페이스다.
+
+| PCIe의 특징             | 설명                                                                 |
+|------------------|----------------------------------------------------------------------|
+| **고속 데이터 전송** | 최대 수십 기가바이트(Gbps)의 데이터 전송 속도를 제공                                |
+| **확장성**        | 1~16개의 레인(lane) 사용 가능, 레인이 많을수록 전송 속도 향상                          |
+| **직렬 통신 방식** | 직렬 데이터 전송을 통해 병렬 방식보다 빠르고 효율적인 데이터 처리                      |
+| **양방향 전송**    | 데이터가 양방향으로 동시에 전송 가능 (Full-duplex 통신)                             |
+| **전력 효율**     | 이전 인터페이스보다 전력 소모가 낮아 더 효율적                                           |
+| **호환성**        | 최신 버전의 PCIe는 이전 버전과 하위 호환 가능                                             |
+| **응용 분야**     | 고성능 그래픽카드, NVMe SSD, 네트워크 카드, 고속 주변기기 연결에 사용                   |
 
 
 ***
