@@ -210,6 +210,20 @@ while True:
         print('P1 off -> led1 off')
 ```
 
+## 실습사진
+
+![image](https://github.com/user-attachments/assets/36cd0f65-0c2b-4296-bd70-68baa84a33aa)
+
+
+## 실습영상
+
+
+
+https://github.com/user-attachments/assets/66378c21-35dc-4e61-83a4-15f7e0d115d0
+
+
+
+
 ***
 
 ## LED Pull-up 저항 실습
@@ -238,6 +252,19 @@ while True:
         print("switch: off")
 ```
 
+## 실습사진
+
+![image](https://github.com/user-attachments/assets/c946951e-a4b5-4298-91fb-4a7be7f0b4f6)
+
+
+## 실습영상
+
+
+https://github.com/user-attachments/assets/70362aa2-617d-4edd-ab2b-4fbc032ac47e
+
+
+
+
 ***
 
 ## LED Pull-down 저항 실습
@@ -265,5 +292,18 @@ while True:
         led.on()
         print("switch: on")
 ```
+
+## 실습사진
+
+![image](https://github.com/user-attachments/assets/1a115baa-2f93-4804-90f9-08b9aa837a5c)
+
+
+## 실습영상
+
+
+https://github.com/user-attachments/assets/7fd9deb5-7e04-45d3-ba2a-8864557dec74
+
+
+
 
 ***
