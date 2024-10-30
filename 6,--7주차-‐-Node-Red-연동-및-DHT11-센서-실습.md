@@ -178,3 +178,8 @@ Node-RED 팔레트에서 iiot2k/node-red-gpiox 설치
 
 ![image](https://github.com/user-attachments/assets/d44f6199-a57e-4cf4-a317-424122f8065d)
 
+
+### 이번 내용에 사용될 회로도
+
+![image](https://github.com/user-attachments/assets/3098b8b2-dcc7-4141-867d-a39cb151c7ac)
+
