@@ -172,9 +172,11 @@ Node-RED 팔레트에서 iiot2k/node-red-gpiox 설치
 ![image](https://github.com/user-attachments/assets/b5b02bd7-4148-4f5b-b5a0-f1cef78ca1e6)
 
 
+***
+
 플로우 구성 및 테스트
 
-**(중요)** 하기 전에 반드시 dht11 팔레트를 다운로드 해주세요
+> **(중요)** 하기 전에 반드시 dht11 팔레트를 다운로드 해주세요
 
 ![image](https://github.com/user-attachments/assets/d44f6199-a57e-4cf4-a317-424122f8065d)
 
@@ -183,3 +185,10 @@ Node-RED 팔레트에서 iiot2k/node-red-gpiox 설치
 
 ![image](https://github.com/user-attachments/assets/3098b8b2-dcc7-4141-867d-a39cb151c7ac)
 
+node-red에 1 눌렀을때
+
+![image](https://github.com/user-attachments/assets/375db6ae-5d70-443e-93c1-1995c73d3f29)
+
+node-red에 0 눌렀을때
+
+![image](https://github.com/user-attachments/assets/939fb809-c96b-46fb-8ad4-beeaf6470ccf)
