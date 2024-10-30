@@ -1,22 +1,93 @@
 # 목차
 
-* 전기 전자 이론
-  * 전압과 전류
-  * 옴의 법칙
-  * 아날로그와 디지털신호
-  * 직류(DC)와 교류(AC)
-  * 직류(DC)와 교류(AC)의 차이 및 사용 이유
+* MariaDB 서버 설정
 
-* GPIO
 
-* 통신 프로토콜
-  * SPI (Serial Peripheral Interface)
-  * I2C (Inter-Integrated Circuit)
-  * UART (Universal Asynchronous Receiver-Transmitter)
-  * PCIe (Peripheral Component Interconnect Express)
+## MariaDB 서버 설정
 
-* 라즈베리 파이 내의 Thonny(Python)앱 이용한 LED 실습
+```
+sudo apt-get install mariadb-server
+```
 
-  * GPIO 사용 실습
-  * LED Pull-up 저항 실습
-  * LED Pull-down 저항 실습
+`위 코드를 입력하여 Marina DB 다운로드`
+
+
+```
+sudo service mysql start
+sudo service mysql status
+```
+
+
+`위 코드를 입력하여 mysql 서비스를 시작`
+
+
+![image](https://github.com/user-attachments/assets/1eba2dcc-0fcc-4d1f-aeb7-50430a49096b)
+
+
+### 관리자 접속
+
+> 아래 코드를 입력하여 mysql의 root에 접속, Enter password: 가 출력되면 엔터를 눌러 무시하고 접속가능
+```
+sudo mysql -u root -p
+```
+
+> 그 후 아래 코드를 입력하여 데이터 베이스를 호출
+
+```
+show databases;
+```
+
+![image](https://github.com/user-attachments/assets/2da05686-e14c-4752-be80-12e6fb521615)
+
+### 데이터베이스 및 테이블 생성
+
+``` Python
+-- 데이터베이스 생성
+CREATE DATABASE raspi_dht11 
+CHARACTER SET utf8 
+COLLATE utf8_general_ci;
+
+-- 테이블 생성
+USE raspi_dht11;
+CREATE TABLE collect_data_red2 (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    temp FLOAT,
+    humi FLOAT,
+    ftemp FLOAT,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+```
+
+### 사용자 권한 관리
+
+``` Python
+-- 사용자 생성 및 권한 설정
+CREATE USER 'sj'@'localhost' IDENTIFIED BY 'banted';
+GRANT ALL PRIVILEGES ON raspi_dht11.* TO 'sj'@'localhost';
+FLUSH PRIVILEGES;
+```
+
+> 아래는 초기값이므로 이해가 안된다면 설정할때 무엇을 지칭하는지 확인하기
+
+```
+create user 'username' identified by 'password';
+```
+
+## Node-Red를 활용한 DHT-11 실습
+
+### MySQL 노드 설치
+
+![image](https://github.com/user-attachments/assets/dcee7654-6ed5-47bf-88f7-192d69e3609f)
+
+### 데이터베이스 연결 구성
+
+>  아이디와 비밀번호는 위에서 설정한 본인의 값을 넣자.
+
+![image](https://github.com/user-attachments/assets/2922c575-74bd-4c01-ab6b-5ad49e8d39f6)
+
+## Node-Red를 활용한 DHT-11 실습
+
+![image](https://github.com/user-attachments/assets/6cd73c04-10a3-4343-b8a8-f13915c75227)
+
+
+MariaDB를 이용한 데이터 저장 상태를 확인하고 싶은데 방법을 잘 모르겠다. 알아내는 대로 추가할 예정이다.
