@@ -105,7 +105,9 @@ pip3 install adafruit-circuitpython-dht
 암암 케이블을 이용하여 아래 설명과 사진대로 연결해준다.
 
 센서 VCC: 1번 핀 (3.3V)
+
 센서 GND: 6번 핀 (Ground)
+
 센서 DAT: 7번 핀 (GPIO 4)
 
 ![KakaoTalk_20241030_232512352](https://github.com/user-attachments/assets/928bd321-3216-40f4-a544-e2886a844bb9)
@@ -147,6 +149,7 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 
 Node Red를 실행해준다.
 
+![image](https://github.com/user-attachments/assets/e5505b07-5993-4fd9-a06a-7f7abb39de9a)
 
 
 GPIO 제어 노드를 설치 해준다.
@@ -160,4 +163,12 @@ cd ~/.node-red
 npm install node-red-node-pi-gpio
 ```
 
+![image](https://github.com/user-attachments/assets/3278705b-aafc-4862-aabc-65ee9156966a)
+
+
 Node-RED 팔레트에서 iiot2k/node-red-gpiox 설치
+
+
+![image](https://github.com/user-attachments/assets/b5b02bd7-4148-4f5b-b5a0-f1cef78ca1e6)
+
+
