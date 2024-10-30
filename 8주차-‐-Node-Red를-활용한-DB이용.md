@@ -67,7 +67,7 @@ GRANT ALL PRIVILEGES ON raspi_dht11.* TO 'sj'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
-> 아래는 초기값이므로 이해가 안된다면 설정할때 무엇을 지칭하는지 확인하기
+> 아래는 초기값이므로 이해가 안된다면 설정할때 무엇을 지칭하는지 이 코드를 통해 확인하기
 
 ```
 create user 'username' identified by 'password';
