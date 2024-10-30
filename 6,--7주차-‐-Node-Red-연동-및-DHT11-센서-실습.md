@@ -112,7 +112,7 @@ pip3 install adafruit-circuitpython-dht
 
 ![KakaoTalk_20241030_232512352](https://github.com/user-attachments/assets/928bd321-3216-40f4-a544-e2886a844bb9)
 
-소프트웨어 구현
+### 소프트웨어 구현
 
 ```
 import time
@@ -171,4 +171,10 @@ Node-RED 팔레트에서 iiot2k/node-red-gpiox 설치
 
 ![image](https://github.com/user-attachments/assets/b5b02bd7-4148-4f5b-b5a0-f1cef78ca1e6)
 
+
+플로우 구성 및 테스트
+
+**(중요)** 하기 전에 반드시 dht11 팔레트를 다운로드 해주세요
+
+![image](https://github.com/user-attachments/assets/d44f6199-a57e-4cf4-a317-424122f8065d)
 
