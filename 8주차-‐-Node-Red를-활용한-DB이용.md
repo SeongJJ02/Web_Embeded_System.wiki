@@ -1,6 +1,14 @@
 # 목차
 
 * MariaDB 서버 설정
+  * 관리자 접속
+  * 데이터베이스 및 테이블 생성
+  * 사용자 권한 관리
+
+* Node-Red를 활용한 DHT-11 실습
+  * MySQL 노드 설치
+  * 데이터베이스 연결 구성
+  * 실습
 
 
 ## MariaDB 서버 설정
@@ -83,9 +91,9 @@ create user 'username' identified by 'password';
 
 >  아이디와 비밀번호는 위에서 설정한 본인의 값을 넣자.
 
-![image](https://github.com/user-attachments/assets/2922c575-74bd-4c01-ab6b-5ad49e8d39f6)
+![image](https://github.com/user-attachments/assets/0359b3e9-3cd8-4781-8d71-12ae2a88b56f)
 
-## Node-Red를 활용한 DHT-11 실습
+# Node-Red를 활용한 DHT-11 실습
 
 ![image](https://github.com/user-attachments/assets/6cd73c04-10a3-4343-b8a8-f13915c75227)
 
