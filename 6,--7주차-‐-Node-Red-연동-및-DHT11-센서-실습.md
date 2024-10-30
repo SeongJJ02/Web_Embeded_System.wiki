@@ -185,6 +185,11 @@ Node-RED 팔레트에서 iiot2k/node-red-gpiox 설치
 
 ![image](https://github.com/user-attachments/assets/3098b8b2-dcc7-4141-867d-a39cb151c7ac)
 
+> 실물 완성작
+
+![KakaoTalk_20241031_024656327](https://github.com/user-attachments/assets/c4abfa90-898f-4b20-bf19-2b47b8266260)
+
+
 ### Injection 노드 설정 (Boolean 타입, 0/1 신호)
 
 > node-red에 1 눌렀을때
