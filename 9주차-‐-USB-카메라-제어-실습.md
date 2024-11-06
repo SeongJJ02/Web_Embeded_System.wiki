@@ -33,9 +33,9 @@ Node-RED를 실행한 후 아래의 팔레트들을 ‘install’ 한다.
 
 * node-red-contrib-usbcamera 
 
-![image](https://github.com/user-attachments/assets/5dfa80ba-afa8-41fb-8bc4-3f07e0071f44)
-
 ![image](https://github.com/user-attachments/assets/e138fbf1-233d-4092-acab-6a3fd9bdcae2)
+
+![image](https://github.com/user-attachments/assets/5dfa80ba-afa8-41fb-8bc4-3f07e0071f44)
 
 > ‘File Mode’를 ‘Buffer’ 로 설정
 
@@ -46,17 +46,17 @@ Node-RED를 실행한 후 아래의 팔레트들을 ‘install’ 한다.
 
 * node-red-contrib-image-output
 
-![image](https://github.com/user-attachments/assets/694cac51-fd9e-4203-92d3-a68e65c6bc78)
-
 ![image](https://github.com/user-attachments/assets/d266ddb7-af66-4de1-acc9-17d94a27ec08)
+
+![image](https://github.com/user-attachments/assets/694cac51-fd9e-4203-92d3-a68e65c6bc78)
 
 ***
 
 * node-red-node-base64
 
-![image](https://github.com/user-attachments/assets/0a101b72-c3be-45b6-b92a-159ca6e9b353)
-
 ![image](https://github.com/user-attachments/assets/ff16a93d-903d-4059-9622-d4066c1f3dcc)
+
+![image](https://github.com/user-attachments/assets/0a101b72-c3be-45b6-b92a-159ca6e9b353)
  
 > usbcamera에서 buffer로 입력받은 값을 base64로 변환하게 설정한다.
 
@@ -64,6 +64,13 @@ Node-RED를 실행한 후 아래의 팔레트들을 ‘install’ 한다.
 
 
 ***
+
+* 템플릿 노드를 사용해 HTML 코드 생성
+
+Base64로 변환된 이미지를 HTML 이미지 태그로 표시하기 위해 템플릿 노드를 사용해 HTML 코드를 생성해준다.
+
+![image](https://github.com/user-attachments/assets/04abfefa-7400-45ab-a71b-36b41fb0baf6)
+
 
 ## node-red flow
 
