@@ -1,0 +1,72 @@
+# 목차
+
+* 카메라 실습
+  * Node-RED에서 USB 카메라 사용을 위한 패키지 및 fswebcam 설치
+  * 노드 설치 후 설정
+  * node-red flow
+  * 결과 화면
+# 카메라 실습
+
+## Node-RED에서 USB 카메라 사용을 위한 패키지 및 fswebcam 설치
+
+먼저 USB 카메라 연동 npm 패키지 설치한다.
+
+```
+npm install node-red-contrib-usbcamera
+```
+
+다음은 fswebcam 을 설치한다.
+
+> fswebcam란 Node-RED와 USB 카메라를 연동해 이미지를 캡처하기 위한 도구이다.
+
+```
+sudo apt install fswebcam
+```
+
+Node-RED를 실행한 후 아래의 팔레트들을 ‘install’ 한다.
+
+위에서 ‘usbcamera’ 패키지를 설치한 방법처럼 설치할 수 도 있다.
+
+다음 나오는 사진을 따라 노드를 설치하고 설정해주자.
+
+***
+
+* node-red-contrib-usbcamera 
+
+![image](https://github.com/user-attachments/assets/5dfa80ba-afa8-41fb-8bc4-3f07e0071f44)
+
+![image](https://github.com/user-attachments/assets/e138fbf1-233d-4092-acab-6a3fd9bdcae2)
+
+> ‘File Mode’를 ‘Buffer’ 로 설정
+
+![image](https://github.com/user-attachments/assets/5f202758-5172-42f5-b832-51d7ebed2fb9)
+
+
+***
+
+* node-red-contrib-image-output
+
+![image](https://github.com/user-attachments/assets/694cac51-fd9e-4203-92d3-a68e65c6bc78)
+
+![image](https://github.com/user-attachments/assets/d266ddb7-af66-4de1-acc9-17d94a27ec08)
+
+***
+
+* node-red-node-base64
+
+![image](https://github.com/user-attachments/assets/0a101b72-c3be-45b6-b92a-159ca6e9b353)
+
+![image](https://github.com/user-attachments/assets/ff16a93d-903d-4059-9622-d4066c1f3dcc)
+ 
+> usbcamera에서 buffer로 입력받은 값을 base64로 변환하게 설정한다.
+
+![image](https://github.com/user-attachments/assets/853702e6-8f55-4f4a-b349-8e44ce0e3b18)
+
+
+***
+
+## node-red flow
+
+
+## 결과 화면
+
