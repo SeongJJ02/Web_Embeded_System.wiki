@@ -67,9 +67,24 @@ Node-RED를 실행한 후 아래의 팔레트들을 ‘install’ 한다.
 
 * 템플릿 노드를 사용해 HTML 코드 생성
 
+![image](https://github.com/user-attachments/assets/0d9bd2fb-3338-4ebe-a77a-8291debaaf8f)
+
 Base64로 변환된 이미지를 HTML 이미지 태그로 표시하기 위해 템플릿 노드를 사용해 HTML 코드를 생성해준다.
 
-![image](https://github.com/user-attachments/assets/04abfefa-7400-45ab-a71b-36b41fb0baf6)
+![image](https://github.com/user-attachments/assets/d45977ad-f8b2-4d9e-93e9-5dbf63cad1aa)
+
+
+```
+<img src="data:image/jpeg;base64,{{payload}}" alt="Image" style="max-width: 100%;">
+```
+
+{{payload}}를 사용하여 Base64로 인코딩된 이미지를 HTML 이미지 태그의 src 속성에 삽입한다.
+
+템플릿 노드를 사용하여 위에서 생성한 HTML 코드가 웹페이지에 렌더링 되도록 한다.
+
+![image](https://github.com/user-attachments/assets/370bfc81-33d1-4660-a792-34b90a8b2486)
+
+![image](https://github.com/user-attachments/assets/971ff810-1d88-4669-92e7-cd5cb067cef7)
 
 
 ## node-red flow
