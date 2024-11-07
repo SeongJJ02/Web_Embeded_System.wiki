@@ -11,12 +11,31 @@
 
 ![image](https://github.com/user-attachments/assets/dd3ef458-254c-4ac2-81fa-1ed99b1f21be)
 
-건전지를 넣어 사용하는 미니 온습도계로 외부 환경에서 우리 아이들이 잘 크고있는지 확인하기 힘든 구조인데 
+건전지를 넣어 사용하는 미니 온습도계로 바깥 일정을 하고있을 때 우리 아이들이 잘 크고있는지 확인할 수 없는 구조인데 
 
 이를 이번 프로젝트에 보완하여 HomeAssistant나 homebridge를 이용하여 외부 환경에서
 
 스마트폰 앱을 통해 확인 할 수 있는 온습도계를 만들어볼 예정이다.
 
+***
+
+> [HomeAssistant](https://www.home-assistant.io/)
+
+![image](https://github.com/user-attachments/assets/9cc577aa-0387-43a3-b5c7-9be8027f6ed6)
+
+***
+
+> [Homebridge](https://homebridge.io/)
+
+![image](https://github.com/user-attachments/assets/4e5be9c6-9073-4d8d-b97f-5a0ee5b8b05b)
+
+***
+
 이번 실습에 사용할 추가 물품은 샤오미 온습도계이다.
 
 ![image](https://github.com/user-attachments/assets/cdaa5a0d-0e96-464a-9900-513babbe6908)
+
+필자가 원하는 최종 화면은 다음과 같이 실시간 온습도 정보를 얻는것이다.
+
+![image](https://github.com/user-attachments/assets/6aa4457d-d4df-4cdb-81b6-ba15b4583f6a)
+
