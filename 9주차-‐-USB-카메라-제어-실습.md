@@ -89,6 +89,21 @@ Base64로 변환된 이미지를 HTML 이미지 태그로 표시하기 위해 �
 
 ## node-red flow
 
+![image](https://github.com/user-attachments/assets/af62edce-8de4-4cd7-872d-a7ec4de69549)
+
+## 노드 설명
+
+![image](https://github.com/user-attachments/assets/ed0bfa13-0a56-422c-9be9-1b2c4054738e)
 
 ## 결과 화면
+
+내 라즈베리 파이 기기 문제인지 저번부터 UI 접속이 안된다. (무한로딩) 해결되는대로 수정할 예정이다
+
+![image](https://github.com/user-attachments/assets/8d4c4e7a-9797-444e-8805-92db661192af)
+
+
+
+
+
+
 
