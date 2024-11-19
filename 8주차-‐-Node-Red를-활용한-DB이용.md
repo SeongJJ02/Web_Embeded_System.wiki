@@ -99,7 +99,6 @@ create user 'username' identified by 'password';
 
 ## 실습결과
 
-![image](https://github.com/user-attachments/assets/cf304522-c18d-4490-9f78-7a05fd7d590d)
 
 > 대시보드 보는 방법
 
@@ -110,3 +109,5 @@ create user 'username' identified by 'password';
 Dashboard를 클릭해준다.
 
 ![image](https://github.com/user-attachments/assets/4f09b70d-232e-4cb1-b6b5-2b802ae6d6dd)
+
+![image](https://github.com/user-attachments/assets/cf304522-c18d-4490-9f78-7a05fd7d590d)
