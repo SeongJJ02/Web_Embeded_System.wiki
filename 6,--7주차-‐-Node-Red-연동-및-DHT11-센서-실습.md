@@ -176,7 +176,7 @@ Node-RED 팔레트에서 iiot2k/node-red-gpiox 설치
 
 플로우 구성 및 테스트
 
-> **(중요)** 하기 전에 반드시 dht11 팔레트를 다운로드 해주세요
+> **(중요)** 하기 전에 반드시 dht11 팔레트를 다운로드 해야한다.
 
 ![image](https://github.com/user-attachments/assets/d44f6199-a57e-4cf4-a317-424122f8065d)
 
