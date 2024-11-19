@@ -97,5 +97,6 @@ create user 'username' identified by 'password';
 
 ![image](https://github.com/user-attachments/assets/6cd73c04-10a3-4343-b8a8-f13915c75227)
 
+## 실습결과
 
-MariaDB를 이용한 데이터 저장 상태를 확인하고 싶은데 방법을 잘 모르겠다. 알아내는 대로 추가할 예정이다.
+![image](https://github.com/user-attachments/assets/cf304522-c18d-4490-9f78-7a05fd7d590d)
