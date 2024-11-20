@@ -4,7 +4,8 @@
   * AIoT의 정의
   * 4가지의 주된 AIOT 세그먼트
   * AIoT 주요 기술 및 적용 분야
-  * 
+  * 스마트 라이프를 달성하기 위한 3가지 방법
+  * 센서 및 디바이스, 사용자 인터페이스, 서비스 플랫폼의 지능화
 
 ## AIOT
 
@@ -54,5 +55,35 @@
 <img src="https://github.com/user-attachments/assets/74fd1af3-6bff-4d36-bef1-246d28cead39" width="1000" height="550"/>
 
 ***
+## 스마트 라이프를 달성하기 위한 3가지 방법
+
+* **장비의 AIoT화(Make Devices AIoT Ready)**
+
+* **AIoT 서비스의 확장(Expand AIoT Services)**
+
+* **AIoT 플랫폼의 제공(Provide AIoT Platforms)**
+
+<img src="https://github.com/user-attachments/assets/f55c87d4-f5dc-4783-af4b-e1d29ccd9d94" width="800" height="550"/>
+
+***
+
+## 센서 및 디바이스, 사용자 인터페이스, 서비스 플랫폼의 지능화
+
+AIoT 시스템은 사용자가 개입하지 않고 스스로 작동할 수 있도록 조건식 기반의 서비스 플랫폼인 IFTTT를 이용하여 운영된다.
+
+기본적인 IoT 구현은 온도 모니터링 및 원격 제어 등을 포함하고 있지만, 자동화된 시스템에서 AI 기술이 접목될 경우, 사용자 경험을 향상시킬 수 있다.
+
+예를 들어, 공간 내 사람 수에 따라 인공지능이 적절한 온도를 감지하고 실내 환경을 조절함으로써 미리 냉방 기능을 작동시키는 것이 가능하다.
+
+AIoT 시스템은 센서를 통해 데이터를 수집하고, 해당 데이터를 바탕으로 배터리 소모를 최소화하는 방식으로 작동을 최적화할 수 있다.
+
+인공지능 스피커와 카메라 같은 기기들이 사용자 감지 후 서비스를 제공함으로써, AI 기술의 활용도가 높아지는 경향이 있다.
+
+<img src="https://github.com/user-attachments/assets/a8cc2229-bd7d-4606-9d5a-3ca8570a28bb" width="1000" height="550"/>
+
+
+
+
+
 
 
