@@ -8,7 +8,7 @@
 
 ## AIOT
 
-<img src="https://github.com/user-attachments/assets/b83d406b-86b3-4a72-94cb-b1959cfff681" width="1200" height="600"/>
+<img src="https://github.com/user-attachments/assets/b83d406b-86b3-4a72-94cb-b1959cfff681" width="1200" height="650"/>
 
 ***
 
