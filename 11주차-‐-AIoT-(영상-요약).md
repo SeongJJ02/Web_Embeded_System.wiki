@@ -66,13 +66,13 @@
 
 * **AIoT 플랫폼의 제공(Provide AIoT Platforms)**
 
-<img src="https://github.com/user-attachments/assets/f55c87d4-f5dc-4783-af4b-e1d29ccd9d94" width="800" height="550"/>
+<img src="https://github.com/user-attachments/assets/f55c87d4-f5dc-4783-af4b-e1d29ccd9d94" width="750" height="550"/>
 
 ***
 
 ## 센서 및 디바이스, 사용자 인터페이스, 서비스 플랫폼의 지능화
 
-<img src="https://github.com/user-attachments/assets/a8cc2229-bd7d-4606-9d5a-3ca8570a28bb" width="1000" height="550"/>
+<img src="https://github.com/user-attachments/assets/a8cc2229-bd7d-4606-9d5a-3ca8570a28bb" width="1000" height="650"/>
 
 
 * AIoT 시스템은 사용자가 개입하지 않고 스스로 작동할 수 있도록 조건식 기반의 서비스 플랫폼인 IFTTT를 이용하여 운영된다.
