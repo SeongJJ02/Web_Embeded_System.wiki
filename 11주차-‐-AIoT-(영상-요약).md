@@ -28,6 +28,8 @@
 
 ## 4가지의 주된 AIOT 세그먼트
 
+<img src="https://github.com/user-attachments/assets/071c8b5f-a1f7-4a04-baf8-7418bd6b870d" width="1000" height="550"/>
+
 `1. Wearable`
 
 `2. Smart Home`
@@ -36,7 +38,6 @@
 
 `4. Smart Industry`
 
-<img src="https://github.com/user-attachments/assets/071c8b5f-a1f7-4a04-baf8-7418bd6b870d" width="1000" height="550"/>
 
 ## AIoT 주요 기술 및 적용 분야
 
