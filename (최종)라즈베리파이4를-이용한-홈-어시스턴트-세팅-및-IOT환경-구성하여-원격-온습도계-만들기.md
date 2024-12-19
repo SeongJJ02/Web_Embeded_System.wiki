@@ -387,16 +387,18 @@ CONTAINER ID   IMAGE                             COMMAND                  CREATE
 
 # 실습결과 
 
-![11](https://github.com/user-attachments/assets/138e33cc-7ccf-493b-beab-7de5a777ba4d)
+<img src="https://github.com/user-attachments/assets/138e33cc-7ccf-493b-beab-7de5a777ba4d" width="450" height="900" />
 
-![22](https://github.com/user-attachments/assets/673e0d36-5a61-4e65-a267-350d5a7a68e3)
+<img src="https://github.com/user-attachments/assets/673e0d36-5a61-4e65-a267-350d5a7a68e3" width="450" height="900" />
 
-![33](https://github.com/user-attachments/assets/d8d2ce69-1402-483e-95a0-5ffbb828dedc)
+<img src="https://github.com/user-attachments/assets/d8d2ce69-1402-483e-95a0-5ffbb828dedc" width="450" height="900" />
+
+## 결과화면
+
+<img src="https://github.com/user-attachments/assets/0f7336ab-6c3c-4fdb-8ba6-bff467710c84" width="450" height="900" />
+
+<img src="https://github.com/user-attachments/assets/0457b2fa-e9d1-4af3-a88f-2dfe5bf73a61" width="450" height="900" />
 
 
-
-![KakaoTalk_20241219_114809433](https://github.com/user-attachments/assets/0f7336ab-6c3c-4fdb-8ba6-bff467710c84)
-
-![KakaoTalk_20241219_114809433_01](https://github.com/user-attachments/assets/0457b2fa-e9d1-4af3-a88f-2dfe5bf73a61)
 
 
