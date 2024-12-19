@@ -2,8 +2,9 @@
 
 * 개요 및 배경지식
 * Node-Red 를 이용한 실습
-* 차선책 (샤오미 Mi Home)
 
+* 차선책 (샤오미 Mi Home)
+ * 실습결과
 
 # 개요 및 배경지식
 
@@ -384,7 +385,7 @@ CONTAINER ID   IMAGE                             COMMAND                  CREATE
 
 ***
 
-## 실습결과 
+# 실습결과 
 
 ![11](https://github.com/user-attachments/assets/138e33cc-7ccf-493b-beab-7de5a777ba4d)
 
