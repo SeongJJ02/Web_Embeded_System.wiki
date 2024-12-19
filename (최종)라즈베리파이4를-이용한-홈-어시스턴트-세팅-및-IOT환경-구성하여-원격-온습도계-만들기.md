@@ -74,3 +74,56 @@ https://www.home-assistant.io/installation
 회원가입을 하고 모든 옵션을 본인에게 맞게 설정 한 뒤 들어가면 Home Assistant를 사용하여 기기들을 제어할 수 있다.
 
 왼쪽에는 맵 보기, 로그북, 기록, Hass.io, 구성, 일부 개발자 도구를 볼 수 있는 메뉴가 표시된다.
+
+## MQTT 설정
+
+### Mosquitto Broker 설치
+
+![image](https://github.com/user-attachments/assets/a92b3766-4f5c-4382-9135-4065bb9caf3e)
+
+메뉴 에서 Hass.io를 클릭한다.
+
+![image](https://github.com/user-attachments/assets/05dedb11-ad55-43b7-a361-0f724eb21274)
+
+ADD-ON STORE 로 이동
+
+![image](https://github.com/user-attachments/assets/ed9b6141-999c-42ad-8d3e-735a7eb4a5ce)
+
+ADD-ON STORE 에서  Mosquitto 브로커를 클릭하여 설치한다.
+
+![image](https://github.com/user-attachments/assets/df2f498b-fea4-4616-8011-7662823341c4)
+
+다음 텍스트를 구성 텍스트 상자에 추가합니다.
+
+``` Json
+        {
+  "logins": [
+    {
+      "username": "yourMQTT",
+      "password": "yourMQTTpass"
+    }
+  ],
+  "anonymous": false,
+  "customize": {
+    "active": false,
+    "folder": "mosquitto"
+  },
+  "certfile": "fullchain.pem",
+  "keyfile": "privkey.pem",
+  "quiet_logs": true
+}
+  
+```
+
+MQTT 브로커에 연결하는데 사용하고 싶은 이름으로 사용자 이름과 비밀번호를 변경한다 .
+
+새로운 설정을 저장하고 START를 눌러 새 MQTT 브로커를 시작한다.
+
+![image](https://github.com/user-attachments/assets/b1357196-019c-41d9-a7ab-87771720d612)
+
+Configuration를 클릭하고 Integrations 선택한다.
+
+설정을 기다리는 장치 목록이 표시됩니다.
+
+이 목록에 MQTT가 보이면 CONFIGURE를 클릭합니다 . MQTT 가 목록에 없으면  Configuration  -> General  -> RESTART 로 이동합니다 . 다시 연결되면 Integrations로 돌아가면 MQTT가 거기에 있을 것입니다.
+  
