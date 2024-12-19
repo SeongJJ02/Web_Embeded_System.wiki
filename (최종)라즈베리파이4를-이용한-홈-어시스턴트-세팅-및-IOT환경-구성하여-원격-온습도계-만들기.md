@@ -2,7 +2,7 @@
 
 * 개요 및 배경지식
 * Node-Red 를 이용한 실습
-* 차선책 (
+* 차선책 (샤오미 Mi Home)
 
 
 # 개요 및 배경지식
@@ -309,7 +309,90 @@ Hass.io ADD-ON STORE 에서 아래로 스크롤하여 Node-Red를 찾아 클릭�
 
 # 차선책 (샤오미 Mi Home)
 
-차선책으로 
+차선책으로 다른 방식들을 찾아보니 샤오미 Mi Home이라는 어플을 사용한 방식을 찾게되었다.
+
+순서대로 설정법을 적어나가겠다.
+
+## 라즈베리파이에 Docker 설치
+
+아래 명령어를 통해 Docker 설치 스크립트를 받는다.
+
+```
+wget get.docker.com -O get-docker.sh
+sudo bash get-docker.sh
+```
+
+도커가 잘 실행되고 있는지 확인해본다.
+
+```
+pi@raspberrypi:/docker/mi-connector $ ps -aux | grep docker
+root      1565 31.4  8.7 1007824 83356 ?       Ssl  02:58   4:25 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+pi        3854  0.0  0.0   7348   424 pts/0    S+   03:12   0:00 grep --color=auto docker
+pi@raspberrypi:/docker/mi-connector $ 
+```
+## Mi-Connector 설치
+
+Mi-Connector 도커 이미지를 다운로드 받아 실행한다.
+
+```
+sudo mkdir /docker
+sudo mkdir /docker/mi-connector
+sudo chown -R pi:pi /docker
+sudo docker pull fison67/mi-connector:latest
+sudo docker run -d --restart=always -v /docker/mi-connector:/config --name=mi-connector --net=host -e TZ=Asia/Seoul fison67/mi-connector:latest
+```
+
+그리고 데이터베이스도 설치한다.
+
+```
+sudo docker pull jsurf/rpi-mariadb
+sudo docker run -d --restart=always --name mariadb -e MYSQL_ROOT_PASSWORD=password -e TZ=Asia/Seoul -p 33006:3306 -d jsurf/rpi-mariadb
+```
+
+이제 도커가 잘 실행되고 있는지 확인해본다.
+
+```
+pi@raspberrypi:/docker/mi-connector $ sudo docker ps -a
+CONTAINER ID   IMAGE                             COMMAND                  CREATED         STATUS             PORTS                     NAMES
+577bcbabe8c7   fison67/mi-connector:latest       "/bin/sh -c 'npm sta…"   4 minutes ago   Up 4 minutes                                 mi-connector
+9f0de0bd959c   jsurf/rpi-mariadb  
+```
+## Mi-Connector 설정
+
+설치가 완료되었으면 [http://라즈베리파이주소:30000](http://xn--oi2bn5b1zdb4g8pihnc51a407c:30000/) 으로 접속해본다.
+
+먼저 'Settings > Settings'로 가서 'DB Settings' 항목에서 Resigter 버튼을 누른후 'Settings > Logs'에서 "DB is connected" 로그가 정상적으로 찍히는지 확인해야 한다.
+
+그리고 'Home > Dashboard' 에서 Xiaomi Devices에 기기가 등록이 된다면 성공
+
+등록이 안된다면 'Manage Device > Search Device'를 통해 기기가 검색이 되는지 확인한다. 
+
+기기가 검색이 된다면 토큰만 추출한다면 수동으로 등록을 할 수 있다.
+
+## 토큰 추출 방법
+
+스마트폰에 아래 버전의 미홈을 설치하고 '/Smarthome/logs/plug_DeviceManager' 폴더로 이동.
+해당 폴더에 txt 파일이 있으며 파일을 잘 살펴보면 token을 확인할 수 있다.
+
+## 샤오미 기기 수동 등록
+
+토큰 추출이 완료되었으면 다시 [http://라즈베리파이주소:30000](http://xn--oi2bn5b1zdb4g8pihnc51a407c:30000/) 로 접속한다.
+
+'Manage Device > Device Search'에서 나오는 IP를 기억한다.
+
+그리고 'Manage Device > Device List'에서 Add 버튼을 눌러 기기별 IP 및 토큰을 입력하면 됩니다. 이후 'Manage Device > Add Device[ST]'를 누르면 Smartthings에 기기가 등록이 됩니다.
+
+***
+
+## 실습결과 
+
+![11](https://github.com/user-attachments/assets/138e33cc-7ccf-493b-beab-7de5a777ba4d)
+
+![22](https://github.com/user-attachments/assets/673e0d36-5a61-4e65-a267-350d5a7a68e3)
+
+![33](https://github.com/user-attachments/assets/d8d2ce69-1402-483e-95a0-5ffbb828dedc)
+
+
 
 ![KakaoTalk_20241219_114809433](https://github.com/user-attachments/assets/0f7336ab-6c3c-4fdb-8ba6-bff467710c84)
 
