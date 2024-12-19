@@ -125,5 +125,175 @@ Configuration를 클릭하고 Integrations 선택한다.
 
 설정을 기다리는 장치 목록이 표시됩니다.
 
-이 목록에 MQTT가 보이면 CONFIGURE를 클릭합니다 . MQTT 가 목록에 없으면  Configuration  -> General  -> RESTART 로 이동합니다 . 다시 연결되면 Integrations로 돌아가면 MQTT가 거기에 있을 것입니다.
+이 목록에 MQTT가 보이면 CONFIGURE를 클릭한다. 
+
+MQTT 가 목록에 없으면  Configuration  -> General  -> RESTART 로 이동한다.
+
+다시 연결되면 Integrations로 돌아간다 그럼 MQTT가 거기에 있을 것이다.
   
+![image](https://github.com/user-attachments/assets/5d3ce975-da32-4f77-a47e-f78aa0a040f5)
+
+SUBMIT을 눌러준다.
+
+![image](https://github.com/user-attachments/assets/40568b83-316e-4186-8ebb-445a2be8a341)
+
+FINISH를 눌러준다.
+
+![image](https://github.com/user-attachments/assets/a4e107d9-88d3-4c4e-bf8c-08f400921fa4)
+
+이제 Home Assistant 서버에 연결된 자체 MQTT 서버가 생긴다. 
+
+모든 MQTT 클라이언트에서 Home Assistant IP 주소를 호스트로 사용하고 설정한 MQTT 사용자 이름과 비밀번호를 사용하여 피드와 상호 작용할 수 있다.
+
+![image](https://github.com/user-attachments/assets/74616e44-5b65-4120-9058-32a6f3f32404)
+
+이 기능은 MQTT 포트를 사용하여 인터넷 트래픽을 Home Assistant IP 주소로 가리키는 포트 포워딩을 사용하지 않는 한 로컬 네트워크 내에서만 작동한다.
+
+***
+## Configurator
+
+이 Interactions 도구를 사용하여 설정할 수 있지만 MQTT를 사용하는 것과 같은 다른 장치는 Configuration.YAML 파일에서 설정해야 한다.
+
+![image](https://github.com/user-attachments/assets/0036a2ea-3eae-44e7-9b41-6a968fb6e76e)
+
+ADD-ON STORE에서 Configurator를 찾아 클릭한 뒤 설치링크를 클릭한다.
+
+설치가 완료되면 start 클릭하고 
+
+사이드바에 표시 옵션을 켜려면 클릭한다.
+
+![image](https://github.com/user-attachments/assets/316adac0-7a65-49e4-922a-47ec34ee15f8)
+
+이제 OPEN WEB UI 링크를 클릭하거나 왼쪽에 있는 구성기 메뉴 옵션을 통해 파일 시스템에 액세스할 수 있다.
+
+## Configurator 사용
+
+![image](https://github.com/user-attachments/assets/8fb58b28-c214-462d-9c76-f627ad1f5f1e)
+
+
+Configurator 패널 에서  왼쪽 상단에 있는 폴더 아이콘을 클릭한다.
+
+이렇게 하면 config/ 디렉토리 의 파일 목록이 표시된다 .
+
+configuration.yaml 파일을 클릭해서 연다.
+
+
+
+``` Json
+# Configure a default setup of Home Assistant (frontend, api, etc)
+default_config:
+
+# Uncomment this if you are using SSL/TLS, running in Docker container, etc.
+# http:
+#   base_url: example.duckdns.org:8123
+
+# Text to speech
+tts:
+  - platform: google_translate
+
+sensor:
+  # Weather prediction
+  - platform: yr
+  - platform: mqtt
+    name: "Light Sensor"
+    state_topic: "house/lux"
+    unit_of_measurement: 'Lux'
+    icon: mdi:brightness-6
+  - platform: mqtt
+    name: "Door Sensor"
+    state_topic: "house/door"
+    icon: mdi:door
+  
+fan:
+  - platform: mqtt
+    name: "Fan"
+    state_topic: "house/fan"
+    command_topic: "house/fan"
+    speed_state_topic: "house/fan/speed"
+    speed_command_topic: "house/fan/speed"
+    qos: 0
+    payload_on: "ON"
+    payload_off: "OFF"
+    payload_low_speed: "low"
+    payload_medium_speed: "medium"
+    payload_high_speed: "high"
+    speeds:
+      - low
+      - medium
+      - high
+ 
+light:
+  - platform: mqtt
+    name: "Light 1"
+    state_topic: "house/led/one"
+    command_topic: "house/led/one"
+    brightness_state_topic: "house/led/one/brightness"
+    brightness_command_topic: "house/led/one/brightness"
+    rgb_state_topic: "house/led/one/color"
+    rgb_command_topic: "house/led/one/color"
+    on_command_type: first
+    state_value_template: "{{ value_json.state }}"
+    brightness_value_template: "{{ value_json.brightness }}"
+    rgb_value_template: "{{ value_json.rgb | join(',') }}"
+    qos: 0
+    payload_on: "ON"
+    payload_off: "OFF"
+    optimistic: false
+ 
+lock:
+  - platform: mqtt
+    name: Frontdoor
+    state_topic: "house/lock"
+    command_topic: "house/lock"
+    payload_lock: "LOCK"
+    payload_unlock: "UNLOCK"
+    optimistic: true
+    qos: 1
+    #retain: true
+    value_template: '{{ value.x }}'
+
+group: !include groups.yaml
+automation: !include automations.yaml
+script: !include scripts.yaml
+```
+
+> 참고: 만약 저장되지 않은 변경 사항 이라는 제목의 팝업이 나타나면 파일 닫기 옵션을 클릭한다 .
+
+## Node-Red 사용
+
+![image](https://github.com/user-attachments/assets/1021be3f-e5e7-4398-b8ca-91c452432d28)
+
+
+Hass.io ADD-ON STORE 에서 아래로 스크롤하여 Node-Red를 찾아 클릭한다.
+
+순서를 통해 설명하겠다.
+
+1. 설치 링크를 클릭한 .
+
+2. 설치가 완료되면 구성 섹션 으로 스크롤한다 .
+
+3. 민감한 데이터를 암호화하는 데 사용되는 credential_secret 을 설정한다 . 이것은 단지 비밀번호일 뿐이며, 보조 위치에 저장해야 한다.
+
+![image](https://github.com/user-attachments/assets/4186752c-89fe-48fb-9e9e-830330c6e1d1)
+
+
+4. 다음으로 ssl 과 require_ssl을 false 로  설정한다 .
+
+> 참고: SSL을 추가할 수 있다. 자세한 내용은 설명서를 참조 [하세요](https://github.com/hassio-addons/addon-node-red/blob/v4.0.7/README.md) .
+
+5. 저장 링크를 클릭한다.
+
+6. 이제 위로 스크롤하여 시작 링크를 클릭한다.
+
+![image](https://github.com/user-attachments/assets/f3df89c0-f282-4644-bd0c-16bd34f3842b)
+
+
+7. 시작하는 데 몇 분 정도 걸릴 수 있지만 페이지 하단의 로그를 확인하면 Node-RED가 언제 실행되고 있는지 확인할 수 있다.
+
+8. 원하는 경우 사이드바에 표시를 켠다.
+
+완료되면 이제 OPEN WEB UI 링크나 Node-RED 메뉴 링크를 클릭하여 Node-RED를 열 수 있다.
+
+## Node-RED MQTT 클라이언트 설정
+
+![image](https://github.com/user-attachments/assets/e91ea841-a0a6-4c31-b725-9971bbdd9e17)
