@@ -294,6 +294,14 @@ Hass.io ADD-ON STORE 에서 아래로 스크롤하여 Node-Red를 찾아 클릭�
 
 완료되면 이제 OPEN WEB UI 링크나 Node-RED 메뉴 링크를 클릭하여 Node-RED를 열 수 있다.
 
-## Node-RED MQTT 클라이언트 설정
+## Node-RED MQTT 클라이언트 설정 (오류발생)
 
 ![image](https://github.com/user-attachments/assets/e91ea841-a0a6-4c31-b725-9971bbdd9e17)
+
+이 과정에서 디버깅이 안되는 상황이 벌어져 라즈베리 파이 보드 교체와 SD카드 재설치까지 진행하였지만 실패하였다.
+
+후에 이유를 알아보니 이전에는 라즈베리 파이와 기기만으로 연결이 가능했지만 지금은 전용 어댑터가 있어야 한다는 걸 알았다.
+
+필요한 부품의 사진이다.
+
+![image](https://github.com/user-attachments/assets/8138844d-819d-43d5-8a30-c8d327f62f80)
