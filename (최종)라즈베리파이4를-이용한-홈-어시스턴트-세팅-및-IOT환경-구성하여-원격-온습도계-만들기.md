@@ -2,6 +2,7 @@
 
 * 개요 및 배경지식
 * Node-Red 를 이용한 실습
+* 차선책 (
 
 
 # 개요 및 배경지식
@@ -305,3 +306,13 @@ Hass.io ADD-ON STORE 에서 아래로 스크롤하여 Node-Red를 찾아 클릭�
 ![image](https://github.com/user-attachments/assets/8138844d-819d-43d5-8a30-c8d327f62f80)
 
 필요한 부품의 사진이다.
+
+# 차선책 (샤오미 Mi Home)
+
+차선책으로 
+
+![KakaoTalk_20241219_114809433](https://github.com/user-attachments/assets/0f7336ab-6c3c-4fdb-8ba6-bff467710c84)
+
+![KakaoTalk_20241219_114809433_01](https://github.com/user-attachments/assets/0457b2fa-e9d1-4af3-a88f-2dfe5bf73a61)
+
+
