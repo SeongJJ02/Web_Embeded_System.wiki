@@ -399,6 +399,8 @@ CONTAINER ID   IMAGE                             COMMAND                  CREATE
 
 <img src="https://github.com/user-attachments/assets/0457b2fa-e9d1-4af3-a88f-2dfe5bf73a61" width="450" height="400" />
 
+이후 밖에 나가 휴대폰으로 앱에서 온습도값을 확인해봤을때 정상적으로 앱과 온습도계가 연동되어 값이 나타나는걸 확인할 수 있다.
+
 
 
 
