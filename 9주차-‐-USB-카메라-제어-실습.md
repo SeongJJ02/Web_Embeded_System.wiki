@@ -97,10 +97,7 @@ Base64로 변환된 이미지를 HTML 이미지 태그로 표시하기 위해 �
 
 ## 결과 화면
 
-내 라즈베리 파이 기기 문제인지 저번부터 UI 접속이 안된다. (무한로딩) 해결되는대로 수정할 예정이다
-
-![image](https://github.com/user-attachments/assets/8d4c4e7a-9797-444e-8805-92db661192af)
-
+![image](https://github.com/user-attachments/assets/91049ee5-b59f-490b-b425-a2942fbb3214)
 
 
 
