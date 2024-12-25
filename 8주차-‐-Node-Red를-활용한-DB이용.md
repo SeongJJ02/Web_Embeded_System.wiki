@@ -114,4 +114,4 @@ Dashboard를 클릭해준다.
 
 포트포워딩이 잘 된걸 확인 할 수 있다
 
-![image](https://github.com/user-attachments/assets/3ed1d793-8982-42d2-8871-af5bcb4f2440)
+<img src="https://github.com/user-attachments/assets/3ed1d793-8982-42d2-8871-af5bcb4f2440" width="700" height="500" />
