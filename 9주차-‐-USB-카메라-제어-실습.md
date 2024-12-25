@@ -97,8 +97,9 @@ Base64로 변환된 이미지를 HTML 이미지 태그로 표시하기 위해 �
 
 ## 결과 화면
 
-![image](https://github.com/user-attachments/assets/91049ee5-b59f-490b-b425-a2942fbb3214)
+결과값이 제대로 출력되는걸 확인 할 수 있다.
 
+<img src="https://github.com/user-attachments/assets/91049ee5-b59f-490b-b425-a2942fbb3214" width="480" height="430" />
 
 
 
