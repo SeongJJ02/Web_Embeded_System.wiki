@@ -39,11 +39,13 @@ ESP8266 또는 ESP32를 사용하는 대부분의 IOT 프로젝트는 Adafruit.i
 
 다음은 허브가 없는 일반적인 스마트 홈의 네트워크 맵이다.
 
-![image](https://github.com/user-attachments/assets/dfe62ea2-0ea7-4c66-ba3f-28c57a4865e9)
+![KakaoTalk_20241225_162416111_01](https://github.com/user-attachments/assets/96e146fa-2a26-4982-9220-690f09f1f952)
+
 
 다음은 원격 액세스를 허용하는 로컬 허브를 사용하는 동일한 네트워크의 예다.
 
-![image](https://github.com/user-attachments/assets/2cbfe8ae-17f7-4feb-a6bc-97c919271b28)
+![KakaoTalk_20241225_162416111](https://github.com/user-attachments/assets/36350e09-f432-4d3d-9d56-d8d669656c01)
+
 
 스마트 홈 허브는 인터넷 데이터 사용량을 줄일 뿐만 아니라 기기를 제어하기 위해 여러 앱을 설치할 필요도 없애준다. 
 
