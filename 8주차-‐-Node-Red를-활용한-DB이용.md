@@ -112,4 +112,6 @@ Dashboard를 클릭해준다.
 
 ### 결과
 
-![image](https://github.com/user-attachments/assets/cf304522-c18d-4490-9f78-7a05fd7d590d)
+포트포워딩이 잘 된걸 확인 할 수 있다
+
+![image](https://github.com/user-attachments/assets/18d86dbb-ee82-43c6-82e2-f726cc314540)
